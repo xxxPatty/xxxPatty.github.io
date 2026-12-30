@@ -4,4 +4,9 @@ permalink: /cv/
 classes: wide
 ---
 
-You can download my CV here: **[CV (PDF)](/assets/files/cv.pdf)**.
+<iframe
+  src="{{ '/assets/files/cv.pdf' | relative_url }}"
+  width="100%"
+  height="1100px"
+  style="border: none;">
+</iframe>
