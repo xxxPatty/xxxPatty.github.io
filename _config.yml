@@ -9,6 +9,11 @@ plugins:
 
 minimal_mistakes_skin: "default"
 
+analytics:
+  provider: "google-gtag"
+  google:
+    tracking_id: "G-TMXQEWEPLB"
+
 atom_feed:
   hide: true
 
