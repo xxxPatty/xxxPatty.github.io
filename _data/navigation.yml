@@ -9,7 +9,7 @@ main:
     url: /publications/
 
   - title: "CV"
-    url: /cv/
+    url: /assets/files/cv.pdf
 
   - title: "About"
     url: /about/
